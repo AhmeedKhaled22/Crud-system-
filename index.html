@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="style/bootstrap.css" />
+    <link rel="stylesheet" href="style/all.min.css" />
+    <link rel="stylesheet" href="style/style.css" />
+  </head>
+  <body>
+    <div class="container w-75 py-5">
+      <label for="productName">productName</label>
+      <input
+        type="text"
+        name="productName"
+        id="productName"
+        class="form-control my-3 "
+      />
+      <div class="alert alert-danger d-none " id="productNameAlert">
+        <p>must start with upper case</p>
+      </div>
+
+      <label for="productPrice">product price</label>
+      <input
+        type="text"
+        name="productPrice"
+        id="productPrice"
+        class="form-control my-3"
+      />
+      <div class="alert alert-danger d-none " id="productAlertPrice">
+        <p>number only mix mum 5 number </p>
+      </div>
+
+      <label for="productcat">product cat</label>
+      <input
+        type="text"
+        name="productCat"
+        id="productCat"
+        class="form-control my-3"
+      />
+       <div class="alert alert-danger d-none " id="productAlertCat">
+        <p>must start with upper case</p>
+      </div>
+
+
+
+      <label for="productDesc">product Desc</label>
+      <input
+        type="text"
+        name="productDesc"
+        id="productDesc"
+        class="form-control my-3"
+      />
+            <div class="alert alert-danger d-none " id="productAlertDesc">
+        <p>must start with upper case</p>
+      </div>
+      <button class="btn btn-outline-danger" id="btn" onclick="addproduct()">
+        add product
+      </button>
+      <input
+        type="text"
+        name="searchprdocut"
+        id="searchprdocut"
+        placeholder="search"
+        class="form-control my-3"
+        onkeyup="searchProduct(this.value)"
+      />
+    <div class="container">
+      <table class="table">
+        <thead>
+          <tr>
+            <th>index</th>
+            <th>productName</th>
+            <th>product price</th>
+            <th>product cat</th>
+            <th>product Desc</th>
+            <td>Update</td>
+            <td>delete</td>
+          </tr>
+        </thead>
+        <tbody id="rowData"></tbody>
+      </table>
+    </div>
+    <script src="js/script.js"></script>
+  </body>
+</html>
